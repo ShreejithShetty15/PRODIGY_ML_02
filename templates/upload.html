@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NeuroCluster AI</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#020617;
+    overflow:hidden;
+    position:relative;
+}
+
+body::before{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:#06b6d4;
+    filter:blur(150px);
+    border-radius:50%;
+    top:-180px;
+    left:-120px;
+    opacity:0.18;
+}
+
+body::after{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:#8b5cf6;
+    filter:blur(150px);
+    border-radius:50%;
+    bottom:-180px;
+    right:-120px;
+    opacity:0.18;
+}
+
+.container{
+    width:500px;
+
+    background:rgba(255,255,255,0.06);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    text-align:center;
+
+    color:white;
+
+    position:relative;
+
+    z-index:2;
+
+    box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+h1{
+    font-size:46px;
+    margin-bottom:12px;
+
+    background:linear-gradient(90deg,#06b6d4,#8b5cf6);
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+    color:#94a3b8;
+    margin-bottom:30px;
+}
+
+.upload-box{
+    border:2px dashed rgba(255,255,255,0.2);
+
+    border-radius:24px;
+
+    padding:40px;
+
+    transition:0.3s;
+
+    margin-bottom:25px;
+}
+
+.upload-box:hover{
+    border-color:#06b6d4;
+
+    box-shadow:0 0 25px rgba(6,182,212,0.25);
+}
+
+input[type=file]{
+    color:white;
+    margin-top:15px;
+}
+
+button{
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:linear-gradient(135deg,#06b6d4,#8b5cf6);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 25px rgba(139,92,246,0.35);
+}
+
+.ai-text{
+    margin-top:25px;
+    color:#06b6d4;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>NeuroCluster AI</h1>
+
+    <div class="subtitle">
+        Upload customer dataset for AI-powered segmentation
+    </div>
+
+    <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+        <div class="upload-box">
+
+            <h2>Upload CSV Dataset</h2>
+
+            <input type="file" name="file" required>
+
+        </div>
+
+        <button type="submit">
+            Run AI Segmentation
+        </button>
+
+    </form>
+
+    <div class="ai-text">
+        Advanced clustering powered by K-Means AI Engine
+    </div>
+
+</div>
+
+</body>
+
+</html>

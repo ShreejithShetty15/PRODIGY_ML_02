@@ -1,0 +1,33 @@
+
+
+NEUROCLUSTER AI - CUSTOMER SEGMENTATION REPORT
+
+--------------------------------------------------
+
+Total Customers Analyzed: 200
+
+Average Income: ₹60.6k
+
+Average Spending Score: 50.2
+
+Dominant Segment: Luxury Buyers
+
+--------------------------------------------------
+
+AI Insights:
+
+1. High-value customer groups demonstrate strong spending behavior.
+
+2. AI clustering detected multiple unique purchasing patterns.
+
+3. Premium customer segments contribute significantly to business value.
+
+4. Smart shoppers show stable and optimized spending habits.
+
+--------------------------------------------------
+
+Generated dynamically using uploaded dataset.
+
+Powered by NeuroCluster AI
+Flask + K-Means Clustering + Plotly
+
